@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/app.css">
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/Logo.png">
+    <script src="js/app.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js" defer></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js" defer></script>
+</head>
+<body>
+    <header id="home">
+        <div class="container">
+            <div class="left">
+                <img src="img/Logo.png" alt="">
+                <p data-key="title1">HELLO, I'M</p>
+                <h1><span data-key="title2">STUDENT</span> <span class="white" data-key="title3">DATA</span> <span class="whites" data-key="title17">SCIENCE</span></h1>
+                <p class="p2" data-key="desc1">Hi, I'm Zidane. I am a student in the data science study program at the Sumatra Institute of Technology.</p>
+                <nav class="navbar">
+                    <button class="toggle-btn" onclick="toggleMenu()">☰</button>
+                    <ul class="nav-links" id="navLinks" data-key="title4">
+                        <li><a href="#home">HOME</a></li>
+                        <li><a href="#about">ABOUT</a></li>
+                        <li><a href="#skill">SKILL</a></li>
+                        <li><a href="#project">PROJECTS</a></li>
+                        <li><a href="#contact">CONTACT</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="right">
+                <img src="img/Logo.png" alt="">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <aside id="about">
+            <article class="about">
+                <h2 data-key="title5">ABOUT ME</h2>
+                <img src="img/AHMAD_ZIDANE_R-removebg-preview.png" alt="foto profile">
+                <p data-key="desc2">
+                    I'm Zidane, a Data Science student with a strong interest in technology. Besides developing web applications, I'm also passionate about game development, cybersecurity, and artificial intelligence.
+                </p>
+                <hr>
+                <ion-icon class="icon1" name="person-outline"></ion-icon>
+            </article>
+        </aside>
+
+        <div id="skill">
+            <article class="skill">
+                <h2 data-key="title6">SKILLS & TOOLS</h2>
+                <ion-icon class="icon2" name="bulb-outline"></ion-icon>
+                <div id="icon-container1">
+                    <img src="img/icon bootstrap.png" class="icon" alt="icon bootstrap">
+                    <img src="img/icon css.png" class="icon" alt="icon css">
+                    <img src="img/icon html.png" class="icon" alt="icon html">
+                    <img src="img/icon js.png" class="icon" alt="icon js">
+                    <img src="img/icon laravel.png" class="icon" alt="icon laravel">
+                    <img src="img/icon php.png" class="icon" alt="icon php">
+                    <img src="img/icon python.png" class="icon" alt="icon python">
+                    <img src="img/icon react js.png" class="icon" alt="icon react js">
+                    <img src="img/icon sql.png" class="icon" alt="icon sql">
+                    <img src="img/icon tailwindcss.png" class="icon" alt="icon tailwindcss">
+                </div>
+
+                <ion-icon class="icon3" name="construct-outline"></ion-icon>
+                <div id="icon-container2">
+                    <img src="img/icon git.png" class="icon" alt="icon git">
+                    <img src="img/icon github.png" class="icon" alt="icon github">
+                    <img src="img/icon mysql.png" class="icon" alt="icon mysql">
+                    <img src="img/icon postman.png" class="icon" alt="icon postman">
+                    <img src="img/icon vscode.png" class="icon" alt="icon vscode">
+                    <img src="img/icon xampp.png" class="icon" alt="icon xampp">
+                </div>
+            </article>
+        </div>
+
+        <div id="project">
+            <article class="project">
+                <h2 data-key="title7">PROJECT</h2>
+                <div class="p-content1">
+                    <img src="img/project1.png" alt="project1">
+                    <h3 data-key="title8">Anime O Miru</h3>
+                    <p data-key="desc3">HTML CSS JAVASCRIPT</p>
+                    <a href="https://github.com/ZIRAME/Anime-O-Miru" target="_blank" data-key="desc4">Github</a>
+                </div>
+                <div class="p-content2">
+                    <img src="img/project2.png" alt="project2">
+                    <h3 data-key="title9">Login Page</h3>
+                    <p data-key="desc5">HTML CSS</p>
+                    <a href="https://github.com/ZIRAME/Login-Page" target="_blank" data-key="desc6">Github</a>
+                </div>
+                <div class="p-content3">
+                    <img src="img/project3.png" alt="project3">
+                    <h3 data-key="title10">First Portfolio</h3>
+                    <p data-key="desc7">HTML CSS</p>
+                    <a href="https://github.com/ZIRAME/First-Portfolio" target="_blank" data-key="desc8">Github</a>
+                </div>
+                <div class="p-content4">
+                    <img src="img/project4.png" alt="project4">
+                    <h3 data-key="title11">Price List</h3>
+                    <p data-key="desc9">HTML CSS JAVASCRIPT</p>
+                    <a href="https://github.com/ZIRAME/Price-List" target="_blank" data-key="desc10">Github</a>
+                </div>
+                <div class="p-content5">
+                    <img src="img/project5.png" alt="project5">
+                    <h3 data-key="title12">ToDo List</h3>
+                    <p data-key="desc11">HTML CSS</p>
+                    <a href="https://github.com/ZIRAME/ToDo-List" target="_blank" data-key="desc12">Github</a>
+                </div>
+            </article>
+        </div>
+
+        <div id="contact">
+            <form  class="contact">
+                <h2 data-key="title13">CONTACT</h1>
+                <p data-key="desc13">Have a question or need assistance? Feel free to contact us by phone, email, or through the form below.</p>
+                <input type="text" placeholder="Name" data-key="desc14">
+                <input type="text" placeholder="Email" data-key="desc15">
+                <br>
+                <textarea name="message" placeholder="Message" data-key="desc16"></textarea>
+                <br>
+                <button id="send" data-key="desc17">Send</button>
+            </form>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-about">
+            <h3 data-key="title14">About me</h3>
+            <p data-key="desc18">I am Ahmad Zidane Rabbaanee, data science students at the Sumatra Institute of Technology</p>
+            <button id="toggleLang">Translate</button>
+            </div>
+
+            <div class="footer-links">
+            <h3 data-key="title15">Navigation</h3>
+            <ul data-key="desc19">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skill">Skill</a></li>
+                <li><a href="#project">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            </div>
+
+            <div class="footer-social">
+            <h3 data-key="title16">Connect</h3>
+            <a href="https://github.com/AhmadZidaneR" target="_blank" data-key="desc20">GitHub</a><br>
+            <a href="https://www.linkedin.com/in/ahmad-zidane-rabbaanee" target="_blank" data-key="desc21">LinkedIn</a><br>
+            <a href="mailto:ahmadzidane301@gmail.com" target="_blank" data-key="desc22">Email</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p data-key="desc23">© 2025 Zidane. Made with idea and code.</p>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
